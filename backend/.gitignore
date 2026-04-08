@@ -1,0 +1,7 @@
+.env
+__pycache__/
+venv/
+*.db
+google_token.json
+node_modules/
+dist/
